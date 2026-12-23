@@ -1,5 +1,5 @@
 const CACHE_PREFIX='dnna-center-';
-const CACHE_NAME='dnna-center-v2';
+const CACHE_NAME='dnna-center-v3';
 const FILES=['index.html','dnna-center-manifest.webmanifest','dnna-center-register-sw.js','dnna-center-touch-icon.png','dnna-center-icon-192.png','dnna-center-icon-512.png'];
 const urlFor=(name)=>new URL(name,self.registration.scope).href;
 const allowed=new Set(FILES.map(urlFor));
